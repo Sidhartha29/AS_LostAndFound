@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "686233415990",
+    "project_id": "vignan-e9b83",
+    "storage_bucket": "vignan-e9b83.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:686233415990:android:639e3e15c8f31f46c50397",
+        "android_client_info": {
+          "package_name": "com.example.lostandfound"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBkhA1IA2ZpiaiaRpP437mvwaW-RSIfCHc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

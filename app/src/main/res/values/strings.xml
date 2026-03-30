@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">LostAndFound</string>
+    <string name="action_settings">Settings</string>
+    <string name="action_logout">Logout</string>
+    <string name="first_fragment_label">Items</string>
+    <string name="second_fragment_label">Report Item</string>
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+
+    <string-array name="item_types">
+        <item>LOST</item>
+        <item>FOUND</item>
+    </string-array>
+</resources>
